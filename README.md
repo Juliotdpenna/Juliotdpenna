@@ -11,6 +11,7 @@ Olá! Meu nome é Júlio César! Atualmente cursando Gestão da Tecnologia da In
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -28,4 +29,11 @@ Olá! Meu nome é Júlio César! Atualmente cursando Gestão da Tecnologia da In
  
 ### [RBAC Manager](https://github.com/Juliotdpenna/RBAC-Manager)
  
-Plataforma de gerenciamento de controle de acesso baseado em papéis (RBAC), criada para praticar conceitos de Segurança da Informação, como IAM. Reúne cadastro de usuários, papéis e permissões, com back-end em **Python** e **SQLite** e interface web em **React** (**Vite**).
+Plataforma de gerenciamento de identidades e acessos (IAM) baseada em RBAC, criada para praticar segurança da informação e Python na prática.
+
+- Usuários, Roles, permissões e grupos, com autorização por permissões
+- Autenticação com JWT e senhas protegidas com Argon2id
+- Rate limiting no login, logs de auditoria e testes automatizados com pytest
+- API em Python (FastAPI) com SQLite e interface web em React (Vite)
+
+🚧 Em desenvolvimento (MVP funcional)
