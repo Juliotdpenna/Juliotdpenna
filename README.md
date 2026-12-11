@@ -23,6 +23,9 @@ Olá! Meu nome é Júlio César! Atualmente cursando Gestão da Tecnologia da In
 ![IAM](https://img.shields.io/badge/IAM-232F3E?style=for-the-badge)
 ![RBAC](https://img.shields.io/badge/RBAC-232F3E?style=for-the-badge)
 ![Segurança da Informação](https://img.shields.io/badge/Seguran%C3%A7a%20da%20Informa%C3%A7%C3%A3o-232F3E?style=for-the-badge)
+![Redes de Computadores](https://img.shields.io/badge/Redes%20de%20Computadores-232F3E?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-232F3E?style=for-the-badge)
+![Criptografia](https://img.shields.io/badge/Criptografia-232F3E?style=for-the-badge)
 ![Gestão de TI](https://img.shields.io/badge/Gest%C3%A3o%20de%20TI-232F3E?style=for-the-badge)
 
 ## 🚀 Projeto em destaque
